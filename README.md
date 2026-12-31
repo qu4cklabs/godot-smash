@@ -6,13 +6,13 @@ Built by [QuackLabs](https://quacklabs.dev) | [Hugging Face Config Repo](https:/
 
 ---
 
-## Part 1: In Plain English
+## Overview
 
 Default Godot export templates include almost everything turned on: 2D physics, VR/XR, multiplayer networking, video decoding, navigation meshes, and C# bindings. That is great for general projects, but if you are building a focused 3D Vulkan game targeting integrated laptops or handheld PCs, you end up shipping dozens of subsystems you never use.
 
 `godot-smash` strips out ~30+ unused modules, keeps the exact 3D runtime pieces we need (Vulkan Mobile, Jolt 3D physics, BasisU/BCdec VRAM texture decoding, occlusion culling, audio, fonts), tunes compiler flags for AMD Zen 2 without breaking LTO, and applies one tiny shader-buffer patch. On our own integrated-GPU test build, pairing this engine profile with a GLB texture stripper removed **87 MB of unused embedded textures** in one pass (plus ~8 MB on a follow-up prop pass) while targeting **35 to 56 FPS** on integrated graphics. Those numbers are from our specific project and hardware, not guaranteed universal benchmarks.
 
-## Part 2: Technical Details & For AI Agents
+## Technical Details
 
 ### Included Files
 - `custom.py`: Flag-verified SCons profile for Godot `4.8-stable` (`6b1d9928daae3867beddb1110a99468b4b09cf34`), `template_release` (`x86_64`), `optimize="speed"`, `lto="full"`, `debug_symbols=False`, `use_static_cpp=True`, `production=True`, `deprecated=False`, `tests=False`, `disable_exceptions=True`, `disable_overrides=False`.
