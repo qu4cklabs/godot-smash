@@ -1,0 +1,7 @@
+[rendering]
+
+renderer/rendering_method="mobile"
+rendering_device/driver.windows="vulkan"
+scaling_3d/mode=0
+lights_and_shadows/directional_shadow/size=1024
+lights_and_shadows/positional_shadow/atlas_size=512
