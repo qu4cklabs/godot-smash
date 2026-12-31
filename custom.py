@@ -94,7 +94,7 @@ module_jolt_physics_enabled = True   # present in 4.8
 module_glslang_enabled = True
 module_meshoptimizer_enabled = True
 module_raycast_enabled = True        # occlusion culling (occlusion culling pass adds OccluderInstance3D)
-module_visual_shader_enabled = False   # audited: 0 VisualShader refs in your project directory (templates only)
-module_tilemap_enabled = False       # audited: TileMap only in addons/phantom_camera/examples (unused demo scenes)
+module_visual_shader_enabled = False   # disabled when project uses ShaderMaterial instead of VisualShader
+module_tilemap_enabled = False       # disabled for pure 3D projects
 module_godot_physics_2d_enabled = False  # matches disable_physics_2d = True
-module_mp3_enabled = True            # 4 .mp3 assets in use
+module_mp3_enabled = True            # enabled for MP3 audio assets
