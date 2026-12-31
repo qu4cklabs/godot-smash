@@ -43,3 +43,10 @@ SKIP_WINDOWS=1 JOBS=$(nproc) bash build_godot_smash.sh
 
 ## License
 MIT License. See [LICENSE](./LICENSE).
+## Links
+
+- GitHub Profile: [github.com/qu4cklabs](https://github.com/qu4cklabs)
+- Lab Log (Dev Blog): [quacklabs.dev/blog](https://quacklabs.dev/blog)
+- Hugging Face Org: [huggingface.co/qu4cklabs-org](https://huggingface.co/qu4cklabs-org)
+- LinkedIn: [linkedin.com/in/darcy-maloney](https://www.linkedin.com/in/darcy-maloney/)
+- Sibling Repos: [local-token-saver](https://github.com/qu4cklabs/local-token-saver) | [duck-hli](https://github.com/qu4cklabs/duck-hli)
